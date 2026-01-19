@@ -1,17 +1,17 @@
 export const about = {
     name: "Imad Maailil",
-    role: "Full-stack Engineer",
-    about: "Full-stack engineer with expertise in Python, Java, and modern frameworks. Experienced in developing scalable web applications, AI-powered solutions, and cloud-deployed backend systems. Skilled in microservices, payment integrations, and driving end-to-end product development.",
+    role: "Backend / Platform Engineer",
+    about: "Backend-focused engineer with expertise in Python, Java, and modern frameworks. Experienced in developing scalable web applications, AI-powered solutions, and cloud-deployed backend systems. Skilled in microservices, payment integrations, and driving end-to-end product development.",
     email: "imadmaailil20@gmail.com",
     location: "Marrakech, Morocco",
-    phone: "+212 783174492",
+    phone: "+(212) 783174492",
     linkedin: "https://www.linkedin.com/in/imad-maailil/",
     github: "https://github.com/Rager511"
 };
 
 export const seo = {
     title: `${about.name}`,
-    description: "Full-stack engineer portfolio showcasing projects, skills, and professional experience, built with Next.js and modern frameworks.",
+    description: "Backend / Platform Engineer portfolio showcasing projects, skills, and professional experience, built with Next.js and modern frameworks.",
     keywords: "portfolio, web developer, full-stack engineer, Next.js, React, Python, Java, AI, cloud"
 };
 
@@ -104,11 +104,11 @@ export const projects = {
 
 export const experience = [
     {
-        title: "Full Stack Engineer - Three Sheep Information Technology",
+        title: "Backend/Platform Engineer - Three Sheep Information Technology",
         location:"Ningbo, China (Hybrid)",
         description:
-            "Designed and developed a scalable iGaming platform supporting casino, sports betting, and horse racing, with seamless wallet integration for users. Implemented third-party payment gateway integration (DirePay) to enable secure deposits and withdrawals in both crypto and fiat currencies. Deployed and managed infrastructure on Alibaba Cloud (ECS) to ensure high availability and performance for production website.",
-        date: "Jun 2025 - Nov 2025",
+            "Designed and implemented backend services for a production iGaming platform, including wallet management and payment workflows supporting crypto and fiat transactions, and deployed cloud infrastructure on Alibaba Cloud (ECS) with a focus on availability, performance, and data integrity.",
+        date: "Jun 2025 - Present",
         tags: [
             "Angular",
             "Node.js",
@@ -125,7 +125,7 @@ export const experience = [
         title: "Intern Full Stack Engineer - AliDanTek",
         location:"Marrakech, Morocco (On site)",
         description:
-            "Developed an AI-powered diagnostics platform analyzing business workflows in real time, providing automated recommendations that reduced manual reporting by ~25% and shortened decision cycles.",
+            "Built backend services for a business diagnostics platform, designing APIs and data pipelines that analyzed operational workflows in real time and generated automated recommendations, reducing manual reporting effort and improving decision turnaround.",
         date: "Feb 2024 - Aug 2024",
         tags: [
             "Next.js",
@@ -151,7 +151,7 @@ export const experience = [
         title: "Intern Full Stack Developer - OneDustry Technologies",
         location:"Casablanca, Morocco (On site)",
         description:
-            "Designed and implemented a car service management web application with RESTful APIs handling high-volume data transactions, improving service scheduling and customer tracking.",
+            "Developed RESTful backend APIs for a car service management system, handling core business logic and database transactions to support scheduling, customer tracking, and high-volume operational data.",
         date: "Jul 2023 - Sep 2023",
         tags: [
             "JavaScript",
@@ -170,7 +170,7 @@ export const experience = [
         title: "Intern Full Stack Developer - Intelicap SARL",
         location:"Marrakech, Morocco (Remote)",
         description:
-            "Built a media streaming platform for animated series, integrating algorithmic optimization to enhance streaming performance, reduce latency, and provide a smooth, personalized user experience.",
+            "mplemented backend components for a media streaming platform, focusing on service performance, data flow optimization, and system reliability to support smooth content delivery.",
         date: "Jul 2022 - Sep 2022",
         tags: [
             "JavaScript",
