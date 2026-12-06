@@ -20,8 +20,8 @@ const languages = [
   },
   {
     name: "Chinese",
-    level: 40,
-    description: "HSK2 – Beginner | score: (163/200)"
+    level: 20,
+    description: "HSK1 – Beginner"
   }
 ];
 

@@ -2,7 +2,7 @@ export const about = {
     name: "Imad Maailil",
     role: "Software Engineer | Full Stack & Backend",
     about: "Software engineer with production experience in backend services, REST APIs, payment and wallet workflows, and cloud deployment, plus full stack work with React and Python. Strong analytical thinking and clear communication, sharpened by real-time technical support work. Bilingual (English/French) and comfortable in fast-paced, remote and cross-functional teams.",
-    email: "imadmaailil20@gmail.com",
+    email: "imadmaailil10@gmail.com",
     location: "Casablanca, Morocco",
     phone: "+(212) 783174492",
     linkedin: "https://www.linkedin.com/in/imad-maailil/",
