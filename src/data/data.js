@@ -1,9 +1,9 @@
 export const about = {
     name: "Imad Maailil",
-    role: "Backend / Platform Engineer",
-    about: "Backend-focused engineer with expertise in Python, Java, and modern frameworks. Experienced in developing scalable web applications, AI-powered solutions, and cloud-deployed backend systems. Skilled in microservices, payment integrations, and driving end-to-end product development.",
+    role: "Software Engineer | Full Stack & Backend",
+    about: "Software engineer with production experience in backend services, REST APIs, payment and wallet workflows, and cloud deployment, plus full stack work with React and Python. Strong analytical thinking and clear communication, sharpened by real-time technical support work. Bilingual (English/French) and comfortable in fast-paced, remote and cross-functional teams.",
     email: "imadmaailil20@gmail.com",
-    location: "Marrakech, Morocco",
+    location: "Casablanca, Morocco",
     phone: "+(212) 783174492",
     linkedin: "https://www.linkedin.com/in/imad-maailil/",
     github: "https://github.com/Rager511"
@@ -11,7 +11,7 @@ export const about = {
 
 export const seo = {
     title: `${about.name}`,
-    description: "Backend / Platform Engineer portfolio showcasing projects, skills, and professional experience, built with Next.js and modern frameworks.",
+    description: "Software engineer (full stack & backend) portfolio showcasing projects, skills, and professional experience, built with Next.js and modern frameworks.",
     keywords: "portfolio, web developer, full-stack engineer, Next.js, React, Python, Java, AI, cloud"
 };
 
@@ -56,6 +56,13 @@ export const socials = {
 export const projects = {
     pinProjects: [
         {
+            title: "Support Analytics Platform",
+            description:
+                "Analytics app that parses free-text support tickets (English/French), tracks repeat contacts and resolution rates, and flags cases needing follow-up through risk-tiered dashboards. Designed the SQLite data model with safe migrations and isolated tests; found and fixed a schema bug that silently broke repeat-contact tracking.",
+            tags: ["Python", "Streamlit", "SQLite", "Plotly", "Data Analytics"],
+            link: ""
+        },
+        {
             title: "Predictive Revenue & Churn Intelligence Platform",
             description:
                 "SaaS platform forecasting customer churn and revenue trends using ML microservices (FastAPI). Deployed in a cloud-native setup using Docker and Kubernetes for scalable model serving.Achieved 89% churn-risk classification accuracy and generated monthly revenue forecasts within ±7% error margin.",
@@ -66,7 +73,7 @@ export const projects = {
             title: "E-commerce Application",
             description:
                 "Developed a complete e-commerce system with dynamic product search, automated email workflows, competitor price scraping, and a custom admin dashboard.Improved product search relevance by ~35%, automated 80% of manual catalog updates.",
-            tags: ["Python", "Django", "SQLite", "MyBeautifulSoup"],
+            tags: ["Python", "Django", "SQLite", "Beautiful Soup"],
             link: ""
         },
         {
@@ -104,11 +111,27 @@ export const projects = {
 
 export const experience = [
     {
+        title: "Technical Support Agent - Telus (Smart Home Security)",
+        location: "Casablanca, Morocco (On site)",
+        description:
+            "Resolve complex smart-home security issues (sensors, security panels, connected devices) live, in English and French, for non-technical customers. Drive first-contact resolution and minimize repeat contacts through structured ticket documentation and proactive follow-up on callbacks and technician dispatches. Built an internal analytics tool from my own ticket data to find recurring failure patterns.",
+        date: "Mar 2026 - Present",
+        tags: ["Technical Troubleshooting", "IoT / Smart Home", "Ticketing Workflows", "Customer Communication", "Python"]
+    },
+    {
+        title: "Backend Developer Intern - PREAX",
+        location: "Moscow, Russia (Remote)",
+        description:
+            "Developed backend features and RESTful APIs in PHP and Laravel, following MVC architecture and clean code standards, and optimized database queries for performance. Delivered assigned backend tasks within strict agile sprint deadlines in a remote team, turning written feature requirements into working, tested code.",
+        date: "Jan 2026 - Mar 2026",
+        tags: ["PHP", "Laravel", "REST APIs", "SQL", "Git"]
+    },
+    {
         title: "Backend/Platform Engineer - Three Sheep Information Technology",
         location:"Ningbo, China (Hybrid)",
         description:
             "Designed and implemented backend services for a production iGaming platform, including wallet management and payment workflows supporting crypto and fiat transactions, and deployed cloud infrastructure on Alibaba Cloud (ECS) with a focus on availability, performance, and data integrity.",
-        date: "Jun 2025 - Present",
+        date: "Jun 2025 - Feb 2026",
         tags: [
             "Angular",
             "Node.js",
@@ -170,7 +193,7 @@ export const experience = [
         title: "Intern Full Stack Developer - Intelicap SARL",
         location:"Marrakech, Morocco (Remote)",
         description:
-            "mplemented backend components for a media streaming platform, focusing on service performance, data flow optimization, and system reliability to support smooth content delivery.",
+            "Implemented backend components for a media streaming platform, focusing on service performance, data flow optimization, and system reliability to support smooth content delivery.",
         date: "Jul 2022 - Sep 2022",
         tags: [
             "JavaScript",
